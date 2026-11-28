@@ -980,12 +980,14 @@ See also: [hledger: Editor configuration](https://hledger.org/editors.html)
 - [vim-beancount](https://github.com/nathangrigg/vim-beancount)
 - [hledger-vim](https://github.com/anekos/hledger-vim)
 - [cmp-beancount](https://github.com/crispgm/cmp-beancount)
+- [ledg-vim](https://github.com/SitanHuang/ledg/tree/ledg2/vim)
 
 #### VS Code
 - [hledger-vscode](https://github.com/mhansen/hledger-vscode) (2017..)
 - [vscode-beancount](https://marketplace.visualstudio.com/items?itemName=Lencerf.beancount) (2023..)
 - [vscode-ledger-mode](https://github.com/glasser/vscode-ledger-mode) (2026)
 - [ledger](https://marketplace.visualstudio.com/items?itemName=mariosangiorgio.ledger) (2016)
+- [ledg](https://marketplace.visualstudio.com/items?itemName=SitanHuang.ledg) (2026)
 
 ### Formatting
 
