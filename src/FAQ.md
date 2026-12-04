@@ -156,6 +156,7 @@ partly because they have less historical and didactic baggage.
 (Some experienced accountants find otherwise.)
 
 - [Hacker News: Double-entry bookkeeping as a directed graph](https://news.ycombinator.com/item?id=39988993)
+- [Hacker News: Plain Text Accounting](https://news.ycombinator.com/item?id=50760133)
 
 ### Why do some balances look negative ?
 
