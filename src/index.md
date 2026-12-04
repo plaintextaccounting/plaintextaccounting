@@ -1106,6 +1106,7 @@ See also: [hledger: Editor configuration](https://hledger.org/editors.html)
 - [ledgedroid](https://github.com/hnvy/ledgedroid) full-featured hledger-like app with data entry & reports (Android, kotlin, 2026)
 - [MoLe](https://fossdroid.com/a/mole.html) mobile client for hledger-web (Android, [java](https://git.ktnx.net/?p=mobile-ledger.git), 2020)
 - [NanoLedger](https://f-droid.org/en/packages/be.chvp.nanoledger) data entry app for h/ledger (Android, kotlin, 2023..)
+- [P-Lens](https://p-lens.jp/en/) data entry app for pachinko/pachislot results as an hledger journal, running hledger in WebAssembly (PWA, Japanese only, [ts+rust](https://github.com/p-lens-dev/p-lens), 2026..)
 - [receiptdroid](https://github.com/hnvy/receiptdroid) offline receipt scanner, an addon for ledgedroid (Android, kotlin, 2026)
 - [hledger.org: Mobile apps](https://hledger.org/mobile.html)
 
