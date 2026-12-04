@@ -155,6 +155,7 @@ Newcomers to accounting find signed numbers much more intuitive and easier to le
 partly because they have less historical and didactic baggage.
 (Some experienced accountants find otherwise.)
 
+- [hledger: Accounting basics > Signed numbers](https://hledger.org/accounting-basics.html#signed-numbers)
 - [Hacker News: Double-entry bookkeeping as a directed graph](https://news.ycombinator.com/item?id=39988993)
 - [Hacker News: Plain Text Accounting](https://news.ycombinator.com/item?id=50760133)
 
