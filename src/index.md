@@ -894,6 +894,7 @@ Some alternate distributions/setups for the PTA apps.
 - [into-ledger](https://github.com/manishrjain/into-ledger) CSV to *ledger converter
 - [invoice2data](https://github.com/invoice-x/invoice2data) extract data from PDF invoices (python)
 - [jali](https://git.darmstadt.ccc.de/jali/jali) downloader/importer to *ledger (python)
+- [Kitforge statement converter](https://kitforge-statements.pages.dev/bank-statement-to-hledger-beancount/) web app that converts bank statements (CSV, Excel, text-based PDF) to *ledger or beancount entries in the browser (nothing uploaded); detects columns and date formats and checks the running balance. Free for CSV/Excel up to 50 transactions; PDF and longer files paid (js)
 - [ldgclip](https://gitlab.com/IanTwenty/ldgclip) import bank transactions via the clipboard with one click (bash/awk)
 - [Ledger (Go)](https://github.com/howeyc/ledger) has limport, a CSV to *ledger converter
 - [ledger-autosync](https://gitlab.com/egh/ledger-autosync) OFX download, OFX to *ledger conversion, deduplication
