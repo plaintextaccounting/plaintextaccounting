@@ -1099,19 +1099,21 @@ revenues:github:$3 one time</title>
 <rect x="16" y="58" width="12" height="12" rx="3" class="fill tl0" />
 <text class="label" x="36" y="69">liabilities:sm</text>
 <line class="grid" x1="69.9" x2="864" y1="352" y2="352" />
-<text class="tick" x="61.9" y="357" text-anchor="end">$-700</text>
-<line class="grid" x1="69.9" x2="864" y1="314.9" y2="314.9" />
-<text class="tick" x="61.9" y="319.9" text-anchor="end">-600</text>
-<line class="grid" x1="69.9" x2="864" y1="277.7" y2="277.7" />
-<text class="tick" x="61.9" y="282.7" text-anchor="end">-500</text>
-<line class="grid" x1="69.9" x2="864" y1="240.6" y2="240.6" />
-<text class="tick" x="61.9" y="245.6" text-anchor="end">-400</text>
-<line class="grid" x1="69.9" x2="864" y1="203.4" y2="203.4" />
-<text class="tick" x="61.9" y="208.4" text-anchor="end">-300</text>
-<line class="grid" x1="69.9" x2="864" y1="166.3" y2="166.3" />
-<text class="tick" x="61.9" y="171.3" text-anchor="end">-200</text>
-<line class="grid" x1="69.9" x2="864" y1="129.1" y2="129.1" />
-<text class="tick" x="61.9" y="134.1" text-anchor="end">-100</text>
+<text class="tick" x="61.9" y="357" text-anchor="end">$-800</text>
+<line class="grid" x1="69.9" x2="864" y1="319.5" y2="319.5" />
+<text class="tick" x="61.9" y="324.5" text-anchor="end">-700</text>
+<line class="grid" x1="69.9" x2="864" y1="287" y2="287" />
+<text class="tick" x="61.9" y="292" text-anchor="end">-600</text>
+<line class="grid" x1="69.9" x2="864" y1="254.5" y2="254.5" />
+<text class="tick" x="61.9" y="259.5" text-anchor="end">-500</text>
+<line class="grid" x1="69.9" x2="864" y1="222" y2="222" />
+<text class="tick" x="61.9" y="227" text-anchor="end">-400</text>
+<line class="grid" x1="69.9" x2="864" y1="189.5" y2="189.5" />
+<text class="tick" x="61.9" y="194.5" text-anchor="end">-300</text>
+<line class="grid" x1="69.9" x2="864" y1="157" y2="157" />
+<text class="tick" x="61.9" y="162" text-anchor="end">-200</text>
+<line class="grid" x1="69.9" x2="864" y1="124.5" y2="124.5" />
+<text class="tick" x="61.9" y="129.5" text-anchor="end">-100</text>
 <line class="axis" x1="69.9" x2="864" y1="92" y2="92" />
 <text class="tick" x="61.9" y="97" text-anchor="end">0</text>
 <text class="tick" x="103" y="373" text-anchor="middle">2026-01-31</text>
@@ -1121,135 +1123,135 @@ revenues:github:$3 one time</title>
 <text class="tick" x="632.4" y="373" text-anchor="middle">2026-09-30</text>
 <text class="tick" x="764.7" y="373" text-anchor="middle">2026-11-30</text>
 <defs>
-<clipPath id="hledger-chart-clip-barv_78.2_92_147.3">
-<path d="M 78.2 92 V 236.3 Q 78.2 239.3 81.2 239.3 H 124.8 Q 127.8 239.3 127.8 236.3 V 92 Z" />
+<clipPath id="hledger-chart-clip-barv_78.2_92_128.9">
+<path d="M 78.2 92 V 217.9 Q 78.2 220.9 81.2 220.9 H 124.8 Q 127.8 220.9 127.8 217.9 V 92 Z" />
 </clipPath>
 </defs>
-<g clip-path="url(#hledger-chart-clip-barv_78.2_92_147.3)">
+<g clip-path="url(#hledger-chart-clip-barv_78.2_92_128.9)">
 <g>
 <title>2026-01-31 · liabilities:sm · $-396.51</title>
-<path class="fill tl0" d="M 78.2 92 V 239.3 Q 78.2 239.3 78.2 239.3 H 127.8 Q 127.8 239.3 127.8 239.3 V 92 Z" />
+<path class="fill tl0" d="M 78.2 92 V 220.9 Q 78.2 220.9 78.2 220.9 H 127.8 Q 127.8 220.9 127.8 220.9 V 92 Z" />
 </g>
 </g>
 <defs>
-<clipPath id="hledger-chart-clip-barv_144.3_92_165.8">
-<path d="M 144.3 92 V 254.8 Q 144.3 257.8 147.3 257.8 H 191 Q 194 257.8 194 254.8 V 92 Z" />
+<clipPath id="hledger-chart-clip-barv_144.3_92_145.1">
+<path d="M 144.3 92 V 234.1 Q 144.3 237.1 147.3 237.1 H 191 Q 194 237.1 194 234.1 V 92 Z" />
 </clipPath>
 </defs>
-<g clip-path="url(#hledger-chart-clip-barv_144.3_92_165.8)">
+<g clip-path="url(#hledger-chart-clip-barv_144.3_92_145.1)">
 <g>
 <title>2026-02-28 · liabilities:sm · $-446.51</title>
-<path class="fill tl0" d="M 144.3 92 V 257.8 Q 144.3 257.8 144.3 257.8 H 194 Q 194 257.8 194 257.8 V 92 Z" />
+<path class="fill tl0" d="M 144.3 92 V 237.1 Q 144.3 237.1 144.3 237.1 H 194 Q 194 237.1 194 237.1 V 92 Z" />
 </g>
 </g>
 <defs>
-<clipPath id="hledger-chart-clip-barv_210.5_92_184.4">
-<path d="M 210.5 92 V 273.4 Q 210.5 276.4 213.5 276.4 H 257.2 Q 260.2 276.4 260.2 273.4 V 92 Z" />
+<clipPath id="hledger-chart-clip-barv_210.5_92_161.4">
+<path d="M 210.5 92 V 250.4 Q 210.5 253.4 213.5 253.4 H 257.2 Q 260.2 253.4 260.2 250.4 V 92 Z" />
 </clipPath>
 </defs>
-<g clip-path="url(#hledger-chart-clip-barv_210.5_92_184.4)">
+<g clip-path="url(#hledger-chart-clip-barv_210.5_92_161.4)">
 <g>
 <title>2026-03-31 · liabilities:sm · $-496.51</title>
-<path class="fill tl0" d="M 210.5 92 V 276.4 Q 210.5 276.4 210.5 276.4 H 260.2 Q 260.2 276.4 260.2 276.4 V 92 Z" />
+<path class="fill tl0" d="M 210.5 92 V 253.4 Q 210.5 253.4 210.5 253.4 H 260.2 Q 260.2 253.4 260.2 253.4 V 92 Z" />
 </g>
 </g>
 <defs>
-<clipPath id="hledger-chart-clip-barv_276.7_92_203">
-<path d="M 276.7 92 V 292 Q 276.7 295 279.7 295 H 323.3 Q 326.3 295 326.3 292 V 92 Z" />
+<clipPath id="hledger-chart-clip-barv_276.7_92_177.6">
+<path d="M 276.7 92 V 266.6 Q 276.7 269.6 279.7 269.6 H 323.3 Q 326.3 269.6 326.3 266.6 V 92 Z" />
 </clipPath>
 </defs>
-<g clip-path="url(#hledger-chart-clip-barv_276.7_92_203)">
+<g clip-path="url(#hledger-chart-clip-barv_276.7_92_177.6)">
 <g>
 <title>2026-04-30 · liabilities:sm · $-546.51</title>
-<path class="fill tl0" d="M 276.7 92 V 295 Q 276.7 295 276.7 295 H 326.3 Q 326.3 295 326.3 295 V 92 Z" />
+<path class="fill tl0" d="M 276.7 92 V 269.6 Q 276.7 269.6 276.7 269.6 H 326.3 Q 326.3 269.6 326.3 269.6 V 92 Z" />
 </g>
 </g>
 <defs>
-<clipPath id="hledger-chart-clip-barv_342.9_92_221.6">
-<path d="M 342.9 92 V 310.6 Q 342.9 313.6 345.9 313.6 H 389.5 Q 392.5 313.6 392.5 310.6 V 92 Z" />
+<clipPath id="hledger-chart-clip-barv_342.9_92_193.9">
+<path d="M 342.9 92 V 282.9 Q 342.9 285.9 345.9 285.9 H 389.5 Q 392.5 285.9 392.5 282.9 V 92 Z" />
 </clipPath>
 </defs>
-<g clip-path="url(#hledger-chart-clip-barv_342.9_92_221.6)">
+<g clip-path="url(#hledger-chart-clip-barv_342.9_92_193.9)">
 <g>
 <title>2026-05-31 · liabilities:sm · $-596.51</title>
-<path class="fill tl0" d="M 342.9 92 V 313.6 Q 342.9 313.6 342.9 313.6 H 392.5 Q 392.5 313.6 392.5 313.6 V 92 Z" />
+<path class="fill tl0" d="M 342.9 92 V 285.9 Q 342.9 285.9 342.9 285.9 H 392.5 Q 392.5 285.9 392.5 285.9 V 92 Z" />
 </g>
 </g>
 <defs>
-<clipPath id="hledger-chart-clip-barv_409_92_240.1">
-<path d="M 409 92 V 329.1 Q 409 332.1 412 332.1 H 455.7 Q 458.7 332.1 458.7 329.1 V 92 Z" />
+<clipPath id="hledger-chart-clip-barv_409_92_210.1">
+<path d="M 409 92 V 299.1 Q 409 302.1 412 302.1 H 455.7 Q 458.7 302.1 458.7 299.1 V 92 Z" />
 </clipPath>
 </defs>
-<g clip-path="url(#hledger-chart-clip-barv_409_92_240.1)">
+<g clip-path="url(#hledger-chart-clip-barv_409_92_210.1)">
 <g>
 <title>2026-06-30 · liabilities:sm · $-646.51</title>
-<path class="fill tl0" d="M 409 92 V 332.1 Q 409 332.1 409 332.1 H 458.7 Q 458.7 332.1 458.7 332.1 V 92 Z" />
+<path class="fill tl0" d="M 409 92 V 302.1 Q 409 302.1 409 302.1 H 458.7 Q 458.7 302.1 458.7 302.1 V 92 Z" />
 </g>
 </g>
 <defs>
-<clipPath id="hledger-chart-clip-barv_475.2_92_230.6">
-<path d="M 475.2 92 V 319.6 Q 475.2 322.6 478.2 322.6 H 521.9 Q 524.9 322.6 524.9 319.6 V 92 Z" />
+<clipPath id="hledger-chart-clip-barv_475.2_92_201.8">
+<path d="M 475.2 92 V 290.8 Q 475.2 293.8 478.2 293.8 H 521.9 Q 524.9 293.8 524.9 290.8 V 92 Z" />
 </clipPath>
 </defs>
-<g clip-path="url(#hledger-chart-clip-barv_475.2_92_230.6)">
+<g clip-path="url(#hledger-chart-clip-barv_475.2_92_201.8)">
 <g>
 <title>2026-07-31 · liabilities:sm · $-620.89</title>
-<path class="fill tl0" d="M 475.2 92 V 322.6 Q 475.2 322.6 475.2 322.6 H 524.9 Q 524.9 322.6 524.9 322.6 V 92 Z" />
+<path class="fill tl0" d="M 475.2 92 V 293.8 Q 475.2 293.8 475.2 293.8 H 524.9 Q 524.9 293.8 524.9 293.8 V 92 Z" />
 </g>
 </g>
 <defs>
-<clipPath id="hledger-chart-clip-barv_541.4_92_249.2">
-<path d="M 541.4 92 V 338.2 Q 541.4 341.2 544.4 341.2 H 588 Q 591 341.2 591 338.2 V 92 Z" />
+<clipPath id="hledger-chart-clip-barv_541.4_92_218">
+<path d="M 541.4 92 V 307 Q 541.4 310 544.4 310 H 588 Q 591 310 591 307 V 92 Z" />
 </clipPath>
 </defs>
-<g clip-path="url(#hledger-chart-clip-barv_541.4_92_249.2)">
+<g clip-path="url(#hledger-chart-clip-barv_541.4_92_218)">
 <g>
 <title>2026-08-31 · liabilities:sm · $-670.89</title>
-<path class="fill tl0" d="M 541.4 92 V 341.2 Q 541.4 341.2 541.4 341.2 H 591 Q 591 341.2 591 341.2 V 92 Z" />
+<path class="fill tl0" d="M 541.4 92 V 310 Q 541.4 310 541.4 310 H 591 Q 591 310 591 310 V 92 Z" />
 </g>
 </g>
 <defs>
-<clipPath id="hledger-chart-clip-barv_607.6_92_243.5">
-<path d="M 607.6 92 V 332.5 Q 607.6 335.5 610.6 335.5 H 654.2 Q 657.2 335.5 657.2 332.5 V 92 Z" />
+<clipPath id="hledger-chart-clip-barv_607.6_92_229.3">
+<path d="M 607.6 92 V 318.3 Q 607.6 321.3 610.6 321.3 H 654.2 Q 657.2 321.3 657.2 318.3 V 92 Z" />
 </clipPath>
 </defs>
-<g clip-path="url(#hledger-chart-clip-barv_607.6_92_243.5)">
+<g clip-path="url(#hledger-chart-clip-barv_607.6_92_229.3)">
 <g>
-<title>2026-09-30 · liabilities:sm · $-655.55</title>
-<path class="fill tl0" d="M 607.6 92 V 335.5 Q 607.6 335.5 607.6 335.5 H 657.2 Q 657.2 335.5 657.2 335.5 V 92 Z" />
+<title>2026-09-30 · liabilities:sm · $-705.55</title>
+<path class="fill tl0" d="M 607.6 92 V 321.3 Q 607.6 321.3 607.6 321.3 H 657.2 Q 657.2 321.3 657.2 321.3 V 92 Z" />
 </g>
 </g>
 <defs>
-<clipPath id="hledger-chart-clip-barv_673.7_92_149.9">
-<path d="M 673.7 92 V 238.9 Q 673.7 241.9 676.7 241.9 H 720.4 Q 723.4 241.9 723.4 238.9 V 92 Z" />
+<clipPath id="hledger-chart-clip-barv_673.7_92_147.4">
+<path d="M 673.7 92 V 236.4 Q 673.7 239.4 676.7 239.4 H 720.4 Q 723.4 239.4 723.4 236.4 V 92 Z" />
 </clipPath>
 </defs>
-<g clip-path="url(#hledger-chart-clip-barv_673.7_92_149.9)">
+<g clip-path="url(#hledger-chart-clip-barv_673.7_92_147.4)">
 <g>
-<title>2026-10-31 · liabilities:sm · $-403.55</title>
-<path class="fill tl0" d="M 673.7 92 V 241.9 Q 673.7 241.9 673.7 241.9 H 723.4 Q 723.4 241.9 723.4 241.9 V 92 Z" />
+<title>2026-10-31 · liabilities:sm · $-453.55</title>
+<path class="fill tl0" d="M 673.7 92 V 239.4 Q 673.7 239.4 673.7 239.4 H 723.4 Q 723.4 239.4 723.4 239.4 V 92 Z" />
 </g>
 </g>
 <defs>
-<clipPath id="hledger-chart-clip-barv_739.9_92_144.8">
-<path d="M 739.9 92 V 233.8 Q 739.9 236.8 742.9 236.8 H 786.6 Q 789.6 236.8 789.6 233.8 V 92 Z" />
+<clipPath id="hledger-chart-clip-barv_739.9_92_142.9">
+<path d="M 739.9 92 V 231.9 Q 739.9 234.9 742.9 234.9 H 786.6 Q 789.6 234.9 789.6 231.9 V 92 Z" />
 </clipPath>
 </defs>
-<g clip-path="url(#hledger-chart-clip-barv_739.9_92_144.8)">
+<g clip-path="url(#hledger-chart-clip-barv_739.9_92_142.9)">
 <g>
-<title>2026-11-30 · liabilities:sm · $-389.75</title>
-<path class="fill tl0" d="M 739.9 92 V 236.8 Q 739.9 236.8 739.9 236.8 H 789.6 Q 789.6 236.8 789.6 236.8 V 92 Z" />
+<title>2026-11-30 · liabilities:sm · $-439.75</title>
+<path class="fill tl0" d="M 739.9 92 V 234.9 Q 739.9 234.9 739.9 234.9 H 789.6 Q 789.6 234.9 789.6 234.9 V 92 Z" />
 </g>
 </g>
 <defs>
-<clipPath id="hledger-chart-clip-barv_806.1_92_163.3">
-<path d="M 806.1 92 V 252.3 Q 806.1 255.3 809.1 255.3 H 852.7 Q 855.7 255.3 855.7 252.3 V 92 Z" />
+<clipPath id="hledger-chart-clip-barv_806.1_92_142.9">
+<path d="M 806.1 92 V 231.9 Q 806.1 234.9 809.1 234.9 H 852.7 Q 855.7 234.9 855.7 231.9 V 92 Z" />
 </clipPath>
 </defs>
-<g clip-path="url(#hledger-chart-clip-barv_806.1_92_163.3)">
+<g clip-path="url(#hledger-chart-clip-barv_806.1_92_142.9)">
 <g>
 <title>2026-12-31 · liabilities:sm · $-439.75</title>
-<path class="fill tl0" d="M 806.1 92 V 255.3 Q 806.1 255.3 806.1 255.3 H 855.7 Q 855.7 255.3 855.7 255.3 V 92 Z" />
+<path class="fill tl0" d="M 806.1 92 V 234.9 Q 806.1 234.9 806.1 234.9 H 855.7 Q 855.7 234.9 855.7 234.9 V 92 Z" />
 </g>
 </g>
 </svg>
@@ -1686,6 +1688,17 @@ revenues:github:$3 one time</title>
 </g>
 </g>
 <defs>
+<clipPath id="hledger-chart-clip-barv_605_343.5_32.5">
+<path d="M 605 343.5 V 373 Q 605 376 608 376 H 652.1 Q 655.1 376 655.1 373 V 343.5 Z" />
+</clipPath>
+</defs>
+<g clip-path="url(#hledger-chart-clip-barv_605_343.5_32.5)">
+<g>
+<title>Sep · expenses:hosting: · $-50.00</title>
+<path class="fill tx0" d="M 605 343.5 V 376 Q 605 376 605 376 H 655.1 Q 655.1 376 655.1 376 V 343.5 Z" />
+</g>
+</g>
+<defs>
 <clipPath id="hledger-chart-clip-barv_671.9_343.5_-196.3">
 <path d="M 671.9 343.5 V 150.2 Q 671.9 147.2 674.9 147.2 H 719 Q 722 147.2 722 150.2 V 343.5 Z" />
 </clipPath>
@@ -1735,17 +1748,6 @@ revenues:github:$3 one time</title>
 <g>
 <title>Nov · expenses:hosting: · $-50.00</title>
 <path class="fill tx0" d="M 738.7 343.5 V 376 Q 738.7 376 738.7 376 H 788.8 Q 788.8 376 788.8 376 V 343.5 Z" />
-</g>
-</g>
-<defs>
-<clipPath id="hledger-chart-clip-barv_805.5_343.5_32.5">
-<path d="M 805.5 343.5 V 373 Q 805.5 376 808.5 376 H 852.6 Q 855.6 376 855.6 373 V 343.5 Z" />
-</clipPath>
-</defs>
-<g clip-path="url(#hledger-chart-clip-barv_805.5_343.5_32.5)">
-<g>
-<title>Dec · expenses:hosting: · $-50.00</title>
-<path class="fill tx0" d="M 805.5 343.5 V 376 Q 805.5 376 805.5 376 H 855.6 Q 855.6 376 855.6 376 V 343.5 Z" />
 </g>
 </g>
 <g>
