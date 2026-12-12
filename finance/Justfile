@@ -23,14 +23,12 @@ check:
     @hledger                    check -s ordereddates && echo "public journal ok"
 
 OUT := '../src/finance.md'
-HLREPORT := "hledger -O html --title= -c '$1000.'"
+CHARTS := 'chart-bs-year chart-is-year chart-bs-month chart-is-month'
 
-# update the reports in finance.md
+# update the charts in finance.md, and the full report page out/finance-charts.html
 reports:
 	sed '/<!-- Everything below is regenerated/q' < {{ OUT }} > .tmpout
-	printf '\n### Balance sheet\n\n%s\n'                               "$({{ HLREPORT }} bs -Y --drop 1)"                      >> .tmpout
-	printf '\n### Income statement\n\n%s\n'                            "$({{ HLREPORT }} is -YTAS --pivot acct:tier --drop 1)" >> .tmpout
-	printf '\n### Running balance\n\n<div id="running">\n%s\n</div>\n' "$({{ HLREPORT }} areg liabilities)"                    >> .tmpout
-	printf '\n### General journal\n\n<div id="txns">\n%s\n</div>\n'    "$(hledger print -O html --explicit --round=soft)"      >> .tmpout
+	for c in {{ CHARTS }}; do hledger $c -O svg >> .tmpout; echo >> .tmpout; done
+	printf '[Full report](finance-charts.html)\n\n' >> .tmpout
 	mv .tmpout {{ OUT }}
-
+	hledger charts-html > ../out/.finance-charts.html && mv ../out/.finance-charts.html ../out/finance-charts.html

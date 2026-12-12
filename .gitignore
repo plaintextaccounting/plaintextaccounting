@@ -1,2 +1,3 @@
 .*
 /out/**/*.html
+!/out/finance-charts.html
