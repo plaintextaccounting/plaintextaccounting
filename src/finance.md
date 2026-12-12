@@ -705,10 +705,8 @@ Most reports are rounded to US dollars.
 <text class="label" x="253.1" y="93">other (2 accounts)</text>
 <rect x="386.6" y="82" width="12" height="12" rx="3" class="fill tx0" />
 <text class="label" x="406.6" y="93">expenses:hosting:</text>
-<line class="line total" x1="543.3" x2="555.3" y1="88" y2="88" />
-<text class="label total" x="563.3" y="93">Net</text>
-<line class="average" x1="602.9" x2="616.9" y1="88" y2="88" />
-<text class="label" x="622.9" y="93">Average</text>
+<line class="average" x1="543.3" x2="557.3" y1="88" y2="88" />
+<text class="label" x="563.3" y="93">Average</text>
 <line class="grid" x1="62" x2="864" y1="376" y2="376" />
 <text class="tick" x="54" y="381" text-anchor="end">-600</text>
 <line class="grid" x1="62" x2="864" y1="332.7" y2="332.7" />
@@ -809,19 +807,6 @@ revenues:github:$3 one time</title>
 <title>2026 · expenses:hosting: · $-550.00</title>
 <path class="fill tx0" d="M 702.3 246 V 365.2 Q 702.3 365.2 702.3 365.2 H 758.3 Q 758.3 365.2 758.3 365.2 V 246 Z" />
 </g>
-</g>
-<polyline class="line total" points="195.7,256.1 463,311 730.3,266.2" />
-<g>
-<title>2024 · Net · $-46.51</title>
-<path class="hit-line total" d="M 195.7 256.1 L 329.3 283.5" />
-</g>
-<g>
-<title>2025 · Net · $-300.00</title>
-<path class="hit-line total" d="M 463 311 L 329.3 283.5 M 463 311 L 596.7 288.6" />
-</g>
-<g>
-<title>2026 · Net · $-93.24</title>
-<path class="hit-line total" d="M 730.3 266.2 L 596.7 288.6" />
 </g>
 <g>
 <title>Average · $-146.58</title>
