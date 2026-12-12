@@ -28,7 +28,7 @@ CHARTS := 'chart-bs-year chart-is-year chart-bs-month chart-is-month'
 # update the charts in finance.md, and the full report page out/finance-charts.html
 reports:
 	sed '/<!-- Everything below is regenerated/q' < {{ OUT }} > .tmpout
-	for c in {{ CHARTS }}; do hledger $c -O svg >> .tmpout; echo >> .tmpout; done
+	for c in {{ CHARTS }}; do printf '```{=html}\n%s\n```\n\n' "$(hledger $c -O svg)" >> .tmpout; done
 	printf '[Full report](finance-charts.html)\n\n' >> .tmpout
 	mv .tmpout {{ OUT }}
 	hledger charts-html > ../out/.finance-charts.html && mv ../out/.finance-charts.html ../out/finance-charts.html

@@ -91,6 +91,7 @@ Produced with plain text accounting, of course ([source](https://github.com/plai
 Most reports are rounded to US dollars.
 
 <!-- Everything below is regenerated -->
+```{=html}
 <svg xmlns="http://www.w3.org/2000/svg" class="hledger-chart" width="880" height="394" viewBox="0 0 880 394" role="img" aria-label="Balances Each Year">
 <title>Balances Each Year</title>
 <style>.hledger-chart{max-width:100%;height:auto;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px}
@@ -417,7 +418,9 @@ Most reports are rounded to US dollars.
 </g>
 </g>
 </svg>
+```
 
+```{=html}
 <svg xmlns="http://www.w3.org/2000/svg" class="hledger-chart" width="880" height="444" viewBox="0 0 880 444" role="img" aria-label="Revenues &amp; Expenses Each Year">
 <title>Revenues &amp; Expenses Each Year</title>
 <style>.hledger-chart{max-width:100%;height:auto;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px}
@@ -815,7 +818,9 @@ revenues:github:$3 one time</title>
 </g>
 <text class="label" x="16" y="418">Total $-439.75, Average $-146.58</text>
 </svg>
+```
 
+```{=html}
 <svg xmlns="http://www.w3.org/2000/svg" class="hledger-chart" width="880" height="394" viewBox="0 0 880 394" role="img" aria-label="Balances This Year">
 <title>Balances This Year</title>
 <style>.hledger-chart{max-width:100%;height:auto;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px}
@@ -1248,7 +1253,9 @@ revenues:github:$3 one time</title>
 </g>
 </g>
 </svg>
+```
 
+```{=html}
 <svg xmlns="http://www.w3.org/2000/svg" class="hledger-chart" width="880" height="444" viewBox="0 0 880 444" role="img" aria-label="Revenues &amp; Expenses This Year">
 <title>Revenues &amp; Expenses This Year</title>
 <style>.hledger-chart{max-width:100%;height:auto;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px}
@@ -1748,6 +1755,7 @@ revenues:github:$3 one time</title>
 </g>
 <text class="label" x="16" y="418">Total $-93.24, Average $-7.77</text>
 </svg>
+```
 
 [Full report](finance-charts.html)
 
