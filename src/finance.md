@@ -85,7 +85,7 @@ title:'Support Simon via Paypal',
 
 </script>
 
-## Financial reports
+## Reports
 
 Produced with plain text accounting, of course ([source](https://github.com/plaintextaccounting/plaintextaccounting/tree/master/finance)).
 Most reports are rounded to US dollars.
