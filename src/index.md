@@ -391,7 +391,7 @@ Inactive projects are sorted by start date then last release date.
 [awk-pta-src]: https://github.com/filiphanes/awk-pta
 [mynt-src]: https://git.sr.ht/~kmaasrud/mynt
 
-[Beancount]: https://github.com/beancount/
+[Beancount]: https://beancount.github.io/
 [Beancount2]: https://beancount.github.io
 [beancount-src]: https://github.com/beancount/beancount/
 [beancount-issues]: https://github.com/beancount/beancount/issues
@@ -519,7 +519,7 @@ td:first-child strong a {
 |---------------------------------|------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------
 |
 | <br>**<a name="user-interfaces" href="#user-interfaces">User interfaces</a>**
-| [CLI]:                          | [ledger]                                                         | [hledger]                                                                                                                   | [beanquery]
+| [CLI]:                          | [ledger][ledger manual]                                                        | [hledger][hledger manual]                                                                                                                  | [beanquery]
 | [TUI]:                          | *[regdel]*                                                       | [hledger add], [hledger-ui], *[hledger-iadd]*, *[puffin]*                                                                   | *[bean-add]*
 | [GUI]:                          | *[Prudent]*, *[ledgerble]*, *[addtrans]*                         | *[fruit-credits]*                                                                                                           |
 | [WUI]:                          | *[ledgeraccounting]*, *[paisa]*, *[cashier]*, *[ledgible]*, *[ledger (howeyc)]*, *[ledger-web (vifon)]*, *[ledger-web (peterkeen)]*, *[ledger-analytics]*, *[node-ledger-web]*  | [hledger-web], *[ledgeraccounting]*, *[paisa]*, *[cashier]*  | *[fava]*, *[paisa]*, *[BeanHub]*
@@ -589,8 +589,8 @@ td:first-child strong a {
 [WUI]:                      https://en.wikipedia.org/wiki/Web_application
 [Android]:                  https://en.wikipedia.org/wiki/Android_(operating_system)
 [IOS]:                      https://en.wikipedia.org/wiki/IOS
-[ledger]:                   https://ledger-cli.org/doc/ledger3.html
-[hledger]:                  https://hledger.org/hledger.html
+[ledger manual]:                 https://ledger-cli.org/doc/ledger3.html
+[hledger manual]:                 https://hledger.org/hledger.html
 [beanquery]:                https://github.com/beancount/beanquery
 
 [regdel]:                   https://github.com/guillaumechereau/regdel
