@@ -865,6 +865,7 @@ Some alternate distributions/setups for the PTA apps.
 <!-- - [acceptarium](https://codeberg.org/plaintextaccounting/acceptarium) brainstorming tooling for scanning data from receipts -->
 - [Ledger](https://www.ledger-cli.org/3.0/doc/ledger3.html#Comma-Separated-Values-files) and [hledger](https://hledger.org/csv.html) have CSV conversion built in. Also:
 - bean-identify, bean-extract, bean-file - import tools provided by Beancount v2
+- [bank-statement-reconciliation-kit](https://github.com/ijuaner/bank-statement-reconciliation-kit) offline US/EU bank CSV running-balance auditor (integer cents, 2x OCR sign-flip detection) with Beancount (closing balance assertions), Ledger/hledger, and QBO/OFX 1.02 exporters (node/python, zero deps)
 - [beanborg](https://github.com/luciano-fiandesio/beanborg) Advanced transaction importer with auto-categorization (python)
 - [beancount-import](https://github.com/jbms/beancount-import) web app/framework for converting various formats to beancount (python)
 - [beancount-openbanking-io](https://github.com/open-banking-io/clients/tree/main/beancount) beangulp importer syncing EEA & UK bank transactions over PSD2, decrypted client-side; no eIDAS certificate, no per-account daily rate-limit (python)
