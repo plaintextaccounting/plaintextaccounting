@@ -865,6 +865,7 @@ Some alternate distributions/setups for the PTA apps.
 <!-- - [acceptarium](https://codeberg.org/plaintextaccounting/acceptarium) brainstorming tooling for scanning data from receipts -->
 - [Ledger](https://www.ledger-cli.org/3.0/doc/ledger3.html#Comma-Separated-Values-files) and [hledger](https://hledger.org/csv.html) have CSV conversion built in. Also:
 - bean-identify, bean-extract, bean-file - import tools provided by Beancount v2
+- [Acquill bank statement PDF to CSV](https://acquill.com/free-tools/bank-statement-to-csv) web page that converts bank and credit card statement PDFs (big Canadian banks) to CSV in the browser, checking each row against the statement's running balance and totals; the PDF isn't uploaded (closed source, js)
 - [bank-statement-reconciliation-kit](https://github.com/ijuaner/bank-statement-reconciliation-kit) offline US/EU bank CSV running-balance auditor (integer cents, 2x OCR sign-flip detection) with Beancount (closing balance assertions), Ledger/hledger, and QBO/OFX 1.02 exporters (node/python, zero deps)
 - [beanborg](https://github.com/luciano-fiandesio/beanborg) Advanced transaction importer with auto-categorization (python)
 - [beancount-import](https://github.com/jbms/beancount-import) web app/framework for converting various formats to beancount (python)
