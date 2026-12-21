@@ -914,6 +914,7 @@ Some alternate distributions/setups for the PTA apps.
 - [smart_importer](https://github.com/johannesjh/smart_importer) library for building smarter CSV to beancount/Fava converters
 - [Tiller](https://www.tillerhq.com) service to download from mostly-US banks to google or microsoft spreadsheets (commercial but pretty good)
 - [total_recall](https://github.com/eval/total_recall) CSV to *ledger converter
+- [WalletFeed](https://walletfeed.app/guides/apple-card-to-github/) iPhone app that writes Apple Card, Apple Cash and Savings transactions from Apple Wallet to Beancount or hledger files in a private GitHub repository, one file a month, kept up to date (commercial)
 
 #### GnuCash
 - [WolfgangFahl/pynomina](https://github.com/WolfgangFahl/pynomina) (updated 2025) interconversion between many formats, including gnucash-xml and beancount
