@@ -27,6 +27,30 @@ Changes merged in the master branch should appear at plaintextaccounting.org wit
 - or `git clone https://github.com/plaintextaccounting/plaintextaccounting.wiki.git`, make changes, and send a PR or push
 - or discuss issues in the [Github issue tracker](https://github.com/plaintextaccounting/plaintextaccounting/issues).
 
+### Adding links and listings
+
+The site's lists of tools, articles, and other resources are curated, not exhaustive.
+We aim to link things that will be useful to PTA users and that they can trust.
+Suggestions are welcome, and these guidelines help us review them quickly:
+
+- **Relevance:** it should be specifically about plain text accounting,
+  eg a PTA app, an add-on, importer or converter for PTA formats, or a PTA article or discussion.
+  General finance, budgeting, or productivity tools usually don't qualify,
+  even if they can export CSV.
+- **Trustworthiness:** it should be easy for reviewers and users to trust what's being submitted.
+- **Track record:** some history and signs of real use are helpful, if the link is borderline.
+- **Disclosure:** listings should be genuinely on topic for the plain text accounting community
+  and should not mainly serve as a funnel to a product or service.
+  If there is a commercial interest, please say so in the PR.
+- **AI assistance:** if your PR or the thing you are linking was mostly written by an AI tool, please say so.
+- **No spammed links:** PRs that are part of a campaign
+  submitting the same project to many lists at once are usually rejected.
+- **Description:** keep the entry to one concise line in the style of its neighbours,
+  saying what it does and which PTA formats/languages it uses.
+
+Maintainers review and accept pull requests at their discretion, using best-effort judgement.
+Pull requests that don't seem a good fit will be closed.
+
 ### Editing tips
 
 The markup is Pandoc markdown
