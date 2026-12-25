@@ -14,4 +14,4 @@ Reconciling often will save you time.*
 - ledger-mode: `C-c C-r`
 - [How to use ledger(1) to reconcile your chequebook with your bank statement](https://mumble.net/~campbell/2017/02/26/ledger/HOWTO-reconcile-cheques)
 - [How to use ledger(1) to reconcile your payments with your payment processor](https://mumble.net/~campbell/2017/02/26/ledger/HOWTO-reconcile-payments)
-
+- [bank-statement-audit](https://github.com/n9896027/bank-statement-audit): Offline, zero-network Python CLI to verify exact-cent opening/running/closing balance tie-out and duplicate FITIDs on exported QBO/OFX/IIF/CSV bank statements (plus a 30-PDF synthetic benchmark)
