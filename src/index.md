@@ -909,6 +909,7 @@ Some alternate distributions/setups for the PTA apps.
 - [limabean-harvest](https://github.com/tesujimath/limabean-harvest) - Beancount importer with transaction pairing across accounts (clojure/rust)
 - [moneymoney-ledger](https://github.com/lukasbestle/moneymoney-ledger) MoneyMoney export extension for *ledger
 - [plaid2text](https://github.com/madhat2r/plaid2text) Plaid API to *ledger/beancount download/conversion
+- [QuorumProof Spreadsheet Compare](https://quorumproof.com/tools/spreadsheet-compare/) free, browser-local CSV and Excel key-based diff tool for spotting missing rows, duplicate keys, and changed amounts before importing or reconciling statements
 - [reckon](https://github.com/cantino/reckon) smart interactive/non-interactive CSV to *ledger converter
 - [slc](https://github.com/marvinpinto/slc) generates Ledger accounting entries, works with generic CSV files as well as the Stripe API
 - [smart_importer](https://github.com/johannesjh/smart_importer) library for building smarter CSV to beancount/Fava converters
